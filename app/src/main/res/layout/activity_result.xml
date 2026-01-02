@@ -1,36 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/resultLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FAFAFA"
-    tools:context=".ResultActivity">
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:id="@+id/cb_status_booking"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        app:buttonCompat="@drawable/baseline_check_circle_24"
+        app:buttonTint="#006400"
+        android:text=""
+        android:checked="true"
+        android:layout_marginBottom="24dp"/>
 
     <TextView
-        android:id="@+id/textResult"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Halaman Servis Anda"
-        android:textSize="22sp"
-        android:textColor="#000000"
+        android:text="Booking Berhasil!"
+        android:textSize="24sp"
         android:textStyle="bold"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="200dp" />
+        android:layout_marginBottom="24dp"/>
 
-    <Button
-        android:id="@+id/btnKembali"
-        android:layout_width="wrap_content"
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Kembali ke Beranda"
-        android:textColor="@android:color/white"
-        android:backgroundTint="#000000"
-        app:layout_constraintTop_toBottomOf="@id/textResult"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="40dp" />
-</androidx.constraintlayout.widget.ConstraintLayout>
+        android:text="Data akan muncul di sini"
+        android:textSize="16sp"
+        android:lineSpacingMultiplier="1.5"/>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "531449793612",
+    "firebase_url": "https://bengkelapp-41b60-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "bengkelapp-41b60",
+    "storage_bucket": "bengkelapp-41b60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531449793612:android:4a08b773a5947405e0f8e9",
+        "android_client_info": {
+          "package_name": "com.PROYEK.proyekpmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZcAtCiuK3Q1SUxTCVSTjm7HBBgTHIO3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
